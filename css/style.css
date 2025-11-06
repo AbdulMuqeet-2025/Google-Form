@@ -1,0 +1,143 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #f1f1f1;
+}
+.container{
+    background-color: #f1f1f1;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.parent{
+    /* background-color: white; */
+    width: 65%;
+    height: 70%;
+    border-radius: 20px;
+    padding: 10px;
+}
+.white-box{
+    background-color:white;
+    border-radius: 20px;
+    height: 80%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.contant-box{
+    width: 50%;
+    /* background-color: bisque; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 50px;
+    padding-left: 30px;
+}
+.input-box{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    flex-direction: column;
+    /* background-color: blueviolet; */
+}
+.contant-box > img{
+    height: 70px;
+    width: 70px;
+}
+.sp-1{
+    font-size: 2em;
+    font-family: "Google Sans", roboto, "Noto Sans Myanmar UI", "Noto Sans Khmer", arial, sans-serif;
+}
+.sp-2{
+    
+    font-family: "Google Sans", roboto, "Noto Sans Myanmar UI", "Noto Sans Khmer", arial, sans-serif;
+}
+.input-box > input{
+    width: 70%;
+    padding: 3%;
+    margin: 5px 50px;
+    background-color: transparent;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+.btn-2{
+    width: 100px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #236be0;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    margin-right: 0px;
+}
+.btn-1{
+    width: 100px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: rgba(35, 107, 224, 0.119);
+    border: none;
+    color: #236be0;
+    border-radius: 30px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    margin-right: 0px;
+}
+.input-box > a{
+    margin-right: 290px;
+}
+.btn-box{
+    margin-right: 30px;
+}
+.link-box{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.btn-2:hover{
+    background-color: #184da1;
+}
+.btn-1:hover{
+    background-color: #236be0;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:768px) {
+    .white-box{
+        flex-direction: column;
+        gap: 20px;
+        height: 435px;
+    }
+    .input-box{
+        width: 100%;
+
+    }
+    .contant-box{
+        padding-top: 0px;
+        
+    }
+    .link-box{
+        gap: 30px;
+    }
+    .right{
+        display: flex;
+        gap: 8px;
+    }
+    .left > select{
+        width: 100px;
+    }
+}
